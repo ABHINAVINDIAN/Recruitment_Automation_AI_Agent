@@ -137,9 +137,6 @@ Follow the browser prompt to allow access. This creates a token.json file.
 
 python manage.py runserver
 
-
-Visit http://127.0.0.1:8000/ to start hiring!
-
 🔒 Security Note
 
 This project uses a .gitignore file to ensure sensitive credentials (token.json, client_secrets.json, .env) and candidate data (cv_pdfs/) are never uploaded to GitHub.
